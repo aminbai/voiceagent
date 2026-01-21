@@ -1,0 +1,7 @@
+{
+  "name": "VoiceFlow AI Agent",
+  "description": "Enterprise-grade AI Voice Agent platform featuring real-time conversational intelligence using Gemini Live API. Includes dashboard for analytics, call logs, and agent configuration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
